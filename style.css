@@ -1,0 +1,323 @@
+@import url('https://fonts.googleapis.com/css?family=Poppins:200,300,400,500,600,700,800,900&display=swap');
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+body
+{
+    background: rgb(206, 201, 167);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+.container2
+{
+    position: relative;
+    width: 100%;
+    max-width: 1000px;
+    min-height: 1000px;
+    background-color: #fff;
+    margin: 50px;
+    display: grid;
+    grid-template-columns: 1fr;
+    box-shadow: 0 35px 55px rgba(0, 0, 0, 0.1);
+}
+.pagepoint
+{
+    position: relative;
+    background: #d3d4da;
+    padding: 40px;
+}
+
+
+.pagepoint h2
+{
+    color: black;
+    font-size: 1.5em;
+    margin: 1px;
+    text-transform: uppercase;
+    text-align: normal;
+    font-weight: 600;
+    line-height: 1em;
+}
+.pagepoint span
+{
+    color: darkgreen;
+    font-size: 1em;
+    margin: 1px;
+    text-transform: none;
+    text-align: none;
+    font-weight: 600;
+    line-height: 0em;
+}
+.contactInfo ul
+{
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+    
+    
+}
+.contactInfo ul li
+{
+    list-style: none;
+    color: #1c337c;
+    font-weight: 600;
+    line-height: 1em;
+    margin: 1px;
+    font-size: smaller;    
+}
+.contactInfo ul li .fa
+{
+    color: #03a9f4;
+    font-size: 11px;
+    width: 15px;
+}
+.summary
+{
+    margin-bottom: 50;
+}
+.summary:last-child
+{
+    margin-bottom: 0;
+}
+.title
+{
+    color: black;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin: 1px;
+    margin-top: 1%;
+    
+}
+.summaryline
+{
+    display: block;
+    border: 0;
+    border-top: 3px solid black;
+    margin: 0;
+    padding: 0;
+}
+p
+{
+   color: black; 
+   margin: 1px; 
+   align-items: right;  
+}
+.skill
+{
+    margin-bottom: 50;
+}
+.skill:last-child
+{
+    margin-bottom: 0;
+}
+.title2
+{
+    color: black;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin: 1px;
+    margin-top: 0.4%;
+}
+.skillline
+{
+    display: block;
+    border: 0;
+    border-top: 3px solid black;
+    margin: 0;
+    padding: 0;
+}
+.skillline ul
+{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);       
+}
+.skillline ul li
+{
+    list-style: none;
+    color: black;
+    font-weight: 500;
+    line-height: 1em;
+    margin: 1px;    
+}
+.Experience
+{
+    margin-bottom: 50;
+}
+.Experience:last-child
+{
+    margin-bottom: 0;
+}
+.title3
+{
+    color: black;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin: 1px;
+    margin-top: 1%;    
+}
+.Experienceline
+{
+    display: block;
+    border: 0;
+    border-top: 3px solid black;
+    margin: 0;
+    padding: 0;
+}
+.Experienceline h5
+{
+    color: black;
+    font-size: medium;
+    margin: 0;
+    text-transform: none;
+    text-align: left;
+    font-weight: 500;    
+}
+.Experienceline h6
+{
+    color: darkgreen;
+    font-size: small;
+    margin: 0;
+    text-transform: none;
+    text-align: left;
+    font-weight: 300;    
+}
+.Experienceline h6 span
+{
+    color: black;
+    font-size: small;
+    margin: 0;
+    text-transform: none;
+    text-align: left;
+    font-weight: 300;    
+}
+.Experienceline div
+{
+    display: grid;
+    grid-template-columns: repeat(7,1fr);    
+}
+.Experienceline div p
+{
+    list-style: none;
+    color: black;
+    font-weight: 300;
+    line-height: 0%;
+    margin: 1px;  
+    font-size: small;  
+}
+.Experienceline div .fa
+{
+    color: #03a9f4;
+    font-size: 12px;
+    width: 15px;
+}
+.Experienceline ul
+{
+    margin-left: 2%;    
+}
+.Ex-line 
+{
+    display: block;
+    border: 0;
+    border-top: 1px dotted black;
+    margin: 0;
+    padding: 0;
+}
+.title3b
+{
+    color: black;
+    font-size: medium;
+    margin: 0;
+    text-transform: none;
+    text-align: left;
+    font-weight: 550;    
+}
+.title3c
+{
+    color: darkgreen;
+    font-size: small;
+    margin-top: 0;
+}
+.Ex-line2
+{
+    display: block;
+    border: 0;
+    border-top: 1px dotted black;
+    margin: 0;
+    padding: 0;
+}
+.Experience uk
+{
+    margin: left 20%;
+    display: grid;
+    grid-template-columns: repeat(2,3fr);    
+}
+
+.Experience uk li
+{
+    list-style: none;
+    color: black;
+    font-weight: none;
+    line-height: none;
+    margin: 1px;  
+    font-size: medium;
+    text-align: initial;  
+}
+.Experience uk li .fa
+{
+    color: black;
+    font-size: 15px;
+    width: 30px;
+}
+.Experience up
+{
+    margin: left 20%;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);    
+}
+
+.Experience up li
+{
+    list-style: none;
+    color: black;
+    font-weight: none;
+    line-height: none;
+    margin: 1px;  
+    font-size: medium;
+    text-align: initial;  
+}
+.Experience up li .fa
+{
+    color: black;
+    font-size: 15px;
+    width: 30px;
+}
+.Experience ut
+{
+    margin: left 20%;
+    display: grid;
+    grid-template-columns: repeat(2,1fr);    
+}
+
+.Experience ut li
+{
+    list-style: none;
+    color: black;
+    font-weight: none;
+    line-height: none;
+    margin: 1px;  
+    font-size: medium;
+    text-align: initial;  
+}
+.Experience a
+{
+    word-spacing: 680px;
+    margin-top: 1px;
+    color: darkblue;
+    font-size: smaller;
+    text-decoration: none;
+}
